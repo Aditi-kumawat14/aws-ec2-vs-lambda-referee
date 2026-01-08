@@ -1,0 +1,4 @@
+1. Compare AWS EC2 and AWS Lambda with trade-offs in cost, scalability, control, and use cases.
+2. Create decision rules based on workload duration, traffic spikes, and cost sensitivity.
+3. Generate pros and cons of AWS EC2 and AWS Lambda for beginners.
+4. Generate a referee-style decision tool while keeping human-in-the-loop control.
